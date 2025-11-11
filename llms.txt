@@ -1,0 +1,108 @@
+# Hugo Documentation
+
+> Hugo is a fast and flexible static site generator written in Go. This documentation covers installation, configuration, content management, templates, functions, methods, deployment, and more. Hugo enables developers to build websites with advanced templating, multilingual support, and powerful taxonomies.
+
+Hugo is optimized for speed and designed for flexibility. It renders complete sites in seconds using its advanced templating system and fast asset pipelines. This documentation is organized into clear sections covering all aspects of Hugo development.
+
+## Getting Started
+
+- [Introduction](about/introduction.md): What Hugo is and core concepts
+- [Quick Start](getting-started/quick-start.md): Build your first Hugo site in minutes
+- [Installation](installation/_index.md): Installing Hugo on various platforms
+- [Directory Structure](getting-started/directory-structure.md): Understanding Hugo's project layout
+- [Configuration](configuration/_index.md): Configuring your Hugo site
+
+## Core Concepts
+
+- [Content Management](content-management/_index.md): Creating and organizing content
+- [Front Matter](content-management/front-matter.md): Metadata for your content files
+- [Page Bundles](content-management/page-bundles.md): Organizing resources with content
+- [Taxonomies](content-management/taxonomies.md): Categories, tags, and custom taxonomies
+- [Menus](content-management/menus.md): Navigation and menu systems
+
+## Templates
+
+- [Template Basics](templates/introduction.md): Hugo's template system fundamentals
+- [Template Lookup Order](templates/lookup-order.md): How Hugo finds templates
+- [Base Templates](templates/base.md): Creating base layouts
+- [List Templates](templates/lists.md): Rendering lists of content
+- [Single Templates](templates/single-page-templates.md): Individual page templates
+- [Partial Templates](templates/partials.md): Reusable template components
+- [Shortcodes](shortcodes/_index.md): Embedded snippets in content
+- [Render Hooks](render-hooks/_index.md): Customizing markdown rendering
+
+## Functions
+
+Hugo provides 200+ template functions organized by category:
+
+- [Collections](functions/collections/_index.md): Slice, dict, where, group operations
+- [Strings](functions/strings/_index.md): String manipulation and formatting
+- [Math](functions/math/_index.md): Mathematical operations
+- [Time](functions/time/_index.md): Date and time formatting
+- [Images](functions/images/_index.md): Image processing and manipulation
+- [Transform](functions/transform/_index.md): Content transformation (Markdown, JSON, XML)
+- [URLs](functions/urls/_index.md): URL construction and parsing
+- [Hugo](functions/hugo/_index.md): Hugo version and environment info
+- [OS](functions/os/_index.md): File system and environment variables
+- [Resources](functions/resources/_index.md): Asset pipeline functions
+
+See [functions/_index.md](functions/_index.md) for the complete function reference.
+
+## Methods
+
+Object methods available on Hugo's data types:
+
+- [Page Methods](methods/page/_index.md): Methods available on Page objects
+- [Site Methods](methods/site/_index.md): Methods available on Site object
+- [Pages Methods](methods/pages/_index.md): Methods for collections of pages
+- [Resource Methods](methods/resource/_index.md): Methods for resource objects
+- [Taxonomy Methods](methods/taxonomy/_index.md): Methods for taxonomy operations
+- [Menu Entry Methods](methods/menu-entry/_index.md): Methods for menu items
+- [Time Methods](methods/time/_index.md): Methods for time objects
+
+## Advanced Features
+
+- [Hugo Modules](hugo-modules/_index.md): Sharing content and themes via modules
+- [Hugo Pipes](hugo-pipes/_index.md): Asset processing pipeline (SCSS, JS, PostCSS)
+- [Image Processing](content-management/image-processing/_index.md): Resize, crop, filter images
+- [Multilingual](content-management/multilingual.md): Multi-language site support
+- [Custom Output Formats](templates/output-formats.md): JSON, AMP, custom formats
+
+## Deployment
+
+- [Hosting and Deployment](host-and-deploy/_index.md): Overview of deployment options
+- [GitHub Pages](host-and-deploy/host-on-github-pages.md): Deploy to GitHub Pages
+- [Netlify](host-and-deploy/host-on-netlify.md): Deploy to Netlify
+- [Vercel](host-and-deploy/host-on-vercel.md): Deploy to Vercel
+- [Cloudflare Pages](host-and-deploy/host-on-cloudflare.md): Deploy to Cloudflare Pages
+- [AWS Amplify](host-and-deploy/host-on-aws-amplify.md): Deploy to AWS Amplify
+
+## Command Line Interface
+
+- [Commands](commands/_index.md): Hugo CLI command reference
+- [hugo](commands/hugo.md): Build your site
+- [hugo server](commands/hugo_server.md): Run development server
+- [hugo new](commands/hugo_new.md): Create new content
+- [hugo deploy](commands/hugo_deploy.md): Deploy your site
+
+## Reference
+
+- [Quick Reference](quick-reference/_index.md): Cheat sheets and quick lookups
+- [Glossary](quick-reference/glossary.md): Hugo terminology
+- [Variables](quick-reference/variables.md): Available template variables
+- [Functions Map](hugo-docs-map.md): Comprehensive documentation index
+
+## Contributing
+
+- [Contribute](contribute/_index.md): How to contribute to Hugo
+- [Development](contribute/development.md): Setting up development environment
+- [Documentation](contribute/documentation.md): Contributing to these docs
+
+## Optional
+
+Additional resources and tools:
+
+- [Showcase](showcase/_index.md): Websites built with Hugo
+- [Tools](tools/_index.md): Third-party Hugo tools
+- [Troubleshooting](troubleshooting/_index.md): Common issues and solutions
+- [News](news/_index.md): Hugo release notes and updates
